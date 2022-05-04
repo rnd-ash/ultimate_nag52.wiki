@@ -1,7 +1,4 @@
-## Ultimate NAG52 wiki
+# Ultimate NAG52
+An open source 722.6 TCM designed as a drop-in for all EGS52 and EGS53 compatible vehicles.
 
-An open source 722.6 TCM for EGS52 and EGS53 compatible vehicles
-
-
-
-TBA
+Wiki is in early WIP stage, so please check back for more information!
