@@ -72,3 +72,27 @@ Flashing via the configuration application is preferred for novice users as it i
 6. After a minute or so, the configuration app will verify the TCM flashed the firmware, and that the firmware is not corrupt. If all goes well, you will see this in the configuration app, and the TCM will auto-reboot to the newly installed firmware!
 
    ![Main menu](images/flash_done.png)
+
+
+## First time configuration
+
+**THIS IS SUPER IMPORTANT**. Once you have your TCM, you MUST configure it for your vehicle! Otherwise the TCM may enter limp mode and not change gears, or shift super roughly!
+
+Within the configuration app, select `Configure vehicle / gearbox`, and then read the TCMs current configuration. This will give you the following table:
+
+   ![Main menu](images/config.png)
+
+You must change the parameters here to match your vehicle, the press write configuration. The TCM will then reboot once successfully written. A list of parameters and what they mean are below:
+
+
+|Option|Meaning|
+|---|---|
+|Using large 722.6|Select this option if you have the larger W5A580 variant of the 722.6 (Default variant is the W5A330. As a rule of thumb, all V6 and V8 engines will have the W5A580, everyone else has the W5A330. A VIN decoder can be used to double check your gearboxes variant|
+|Default drive profile|This is up to you, it is the default drive profile the TCM selects when turned on|
+|Differential ratio|This is the ratio of your rear differential.
+|Tyre circumference|This is the tyre circumference of your REAR wheels. You can use a calculator like [this](https://tiresize.com/tyre-size-calculator/) to enter your rear tyre size and it will give you the circumference.
+|Engine type|Simple. Select if you have a petrol or diesel engine.
+|Engine redline RPM|Enter the redline RPM of your engine here. If you have raised it via a remap, you can enter your new redline RPM here, and the TCM will use that as a reference.
+|Four matic| Enter if you have a 4Matic vehicle (4 wheel drive)
+|Transfer case high ratio (Only when Four matic enabled)|The high ratio of your transfer case. Enter 1.00 if you don't have a transfer case with selectable ranges|
+|Transfer case low ratio (Only when Four matic enabled)|The low ratio of your transfer case. Enter 1.00 if you don't have a transfer case with selectable ranges|
