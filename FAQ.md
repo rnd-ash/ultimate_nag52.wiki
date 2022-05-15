@@ -13,6 +13,7 @@ By taking a physical look at your gearbox's controller, you can very easily tell
 
 Also, be sure to check the physical wiring of your gearbox module (Especially if you have EGS52). Those with CAN shifter modules are compatible, and those without CAN shifter modules are NOT compatible.
 
+
 ### Determining if you have a CAN or non CAN shifter module
 TBA
 
@@ -28,3 +29,6 @@ No. This TCM is designed to be integrated into cars which have a full CAN networ
 ## Can this be used in a non Mercedes vehicle (IE: Jeep / Chrysler etc), which came with the 722.6 transmission from factory?
 
 Eventually yes, however this is a very early work-in-progress as it appears the CAN networks are different for those vehicles when compared to the Mercedes vehicles with EGS52 and EGS53 modules. When the TCM works perfectly in those vehicles, they will be added to the official support list.
+
+## Why is there no schematic or PCB Gerber in the repository
+Currently, there is a closed beta program for testing the module. Once the full production PCB is ready, the schematic and PCB Gerber will be released with it!
